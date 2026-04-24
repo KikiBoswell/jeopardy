@@ -1,0 +1,103 @@
+/* some colors you may find useful:
+  #115ff4
+  #060ce9
+  #28a200
+  #8d2ab5
+  #74119c
+*/
+
+/* body {
+  font-family: "Copse", serif;
+  background-color: #060ce9;
+  color: white;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+} */
+body {
+  font-family: "Copse", serif;
+  background-color: #060ce9;
+  color: white;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+#jeopardy {
+  width: 100%;
+  max-width: 1200px;
+  margin: 30px auto;
+  background-color: #115ff4;
+  border-collapse: collapse;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.7);
+  table-layout: fixed;
+  border: 8px solid #060ce9;
+}
+
+#jeopardy th,
+#jeopardy td {
+  border: 3px solid #060ce9;
+  padding: 12px 10px;
+  vertical-align: middle;
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+#jeopardy th {
+  background-color: #74119c;
+  color: #ffcc00;
+  text-transform: uppercase;
+  font-size: 1.4rem;
+  padding: 18px 10px;
+  word-wrap: break-word;
+  hyphens: auto;
+  height: 85px;
+}
+
+#jeopardy td.clue {
+  background-color: #115ff4;
+  color: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  word-wrap: break-word;
+  hyphens: auto;
+  min-height: 110px;
+}
+
+#jeopardy td.clue:hover {
+  background-color: #28a200;
+}
+
+/* When question is shown */
+#jeopardy td.clue.question {
+  background-color: #115ff4;
+}
+
+/* When answer is shown */
+#jeopardy td.clue.answer {
+  color: #ffcc00;
+  background-color: #8d2ab5;
+  font-style: italic;
+}
+
+button#restart {
+  margin-top: 30px;
+  padding: 15px 40px;
+  font-size: 1.5rem;
+  background-color: #28a200;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button#restart:hover {
+  background-color: #74119c;
+  transform: scale(1.05);
+}
+
+#loading {
+  font-size: 2rem;
+  color: #ffcc00;
+  margin: 80px 0;
+}
